@@ -1,0 +1,13 @@
+{
+  "name": "hatopv3-marketplace",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "preview": "node server.mjs dist",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "description": "HATOP Marketplace Multi-Mitra + Supabase Cloud"
+}
