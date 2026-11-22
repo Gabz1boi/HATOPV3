@@ -109,3 +109,16 @@
 .hatop-qris-photo{width:min(320px,100%);height:auto;background:white;padding:6px}
 #products{scroll-margin-top:90px}
 @media(max-width:560px){.hatop-catalog-form,.hatop-payment-select{grid-template-columns:1fr}.hatop-listing-form{display:grid}.hatop-listing-form input{max-width:none}.hatop-catalog-form button{justify-self:stretch}}
+
+/* HATOPV3: editor detail produk per toko */
+.hatop-shop-add{margin:16px 0 24px;padding:16px;border:1px solid var(--line,#dde6dd);border-radius:14px;background:var(--surface,#fff)}
+.hatop-shop-add summary{cursor:pointer;font-weight:700;color:#206d43}
+.hatop-shop-form{display:grid;gap:14px;margin:16px 0;padding:16px;border:1px solid #e1e9e1;border-radius:14px;background:#fbfdfb}
+.hatop-shop-form label{display:grid;gap:6px;font-weight:600;color:#244330;font-size:14px}
+.hatop-shop-form input,.hatop-shop-form select,.hatop-shop-form textarea{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid #cbd9ce;border-radius:9px;background:#fff;color:#21382a;font:inherit}
+.hatop-shop-form textarea{resize:vertical;min-height:92px}
+.hatop-shop-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hatop-shop-form small{color:#64726a}
+.hatop-shop-form .btn{justify-self:start}
+.hatop-description{white-space:pre-line;overflow-wrap:anywhere}
+@media(max-width:600px){.hatop-shop-form-grid{grid-template-columns:1fr}.hatop-shop-add,.hatop-shop-form{padding:12px}}
