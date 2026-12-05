@@ -16,7 +16,7 @@ const nextDay = n => { const d = new Date(Date.now() + n * DAY); return `${d.get
 // Kanal bantuan aktif & target waktu respons admin (dapat diubah langsung di sini atau via HATOP_CONFIG.supportWhatsapp)
 const SUPPORT_CONFIG = {
   whatsapp: () => String(globalThis.HATOP_CONFIG?.supportWhatsapp || '6281200000000').replace(/[^\d]/g, ''),
-  whatsappDisplay: () => globalThis.HATOP_CONFIG?.supportWhatsappDisplay || '+62 812-0000-0000 (Admin HATOP)',
+  whatsappDisplay: () => globalThis.HATOP_CONFIG?.supportWhatsappDisplay || '+62 831-0614-8483 (Admin HATOP)',
   hours: 'Senin – Sabtu, 08:00 – 18:00 WIB',
   area: 'Balige · Laguboti · Silaen, Kab. Toba',
   slaChat: '≤ 15 Menit',
